@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div id="container">
+    <div id="header">
+      <h2>SMIT Chatbot</h2>
+      <img src="ai.png" id="ai-logo" alt="">
+     
+    </div>
+
+    <ul id="list"></ul>
+
+    <div id="typing" style="display:none;">Typing...</div>
+
+    <input 
+      type="text" 
+      id="user" 
+      placeholder="Enter your message..." 
+      onkeydown="message(event)">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

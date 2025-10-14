@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#container {
+  width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+#header {
+  background: #7a2cbf;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#header img {
+  width: 30px;
+  height: 30px;
+}
+
+#list {
+  flex: 1;
+  list-style: none;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.user-msg {
+  align-self: flex-end;
+  background: #7a2cbf;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 18px;
+  margin: 5px 0;
+  max-width: 75%;
+  border-bottom-right-radius: 0;
+}
+
+.bot-msg {
+  align-self: flex-start;
+  background: #e2e2e2;
+  color: #333;
+  padding: 10px 15px;
+  border-radius: 18px;
+  margin: 5px 0;
+  max-width: 75%;
+  position: relative;
+
+}
+
+
+#typing {
+  padding: 10px;
+  color: gray;
+  font-size: 14px;
+  font-style: italic;
+}
+
+#user {
+  border: none;
+  border-top: 1px solid #ddd;
+  padding: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.course-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.course-btn {
+  background: #7a2cbf;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 15px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border: none;
+}
+
+.course-btn:hover {
+  background: #5b1d8f;
+}
